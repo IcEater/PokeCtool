@@ -1,0 +1,11 @@
+{
+  "name": "pokectool",
+  "version": "0.1.0",
+  "description": "Poke'Catch 轻量辅助工具：在宝可梦图标上直接显示当前口味数据（属性增/减）",
+  "type": "module",
+  "scripts": {
+    "build": "node build.mjs",
+    "check": "node build.mjs && node --check dist/pokectool.user.js"
+  },
+  "license": "MIT"
+}
